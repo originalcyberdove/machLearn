@@ -1,0 +1,47 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+
+# ===== Virtual Environments =====
+venv/
+env/
+.venv/
+
+# ===== Jupyter / Notebooks =====
+.ipynb_checkpoints/
+
+# ===== ML Models & Artifacts =====
+*.pkl
+*.joblib
+*.h5
+*.onnx
+*.sav
+*.pt
+*.pth
+
+# ===== Datasets =====
+*.csv
+*.tsv
+*.xlsx
+*.json
+data/
+datasets/
+
+# ===== Experiment Outputs =====
+runs/
+logs/
+outputs/
+results/
+
+# ===== Temporary Files =====
+*.tmp
+*.bak
+*.log
+
+# ===== OS & IDE =====
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
